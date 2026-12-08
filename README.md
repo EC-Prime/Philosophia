@@ -67,11 +67,5 @@ Philosophia/
 <p><img src = "new-UI.png"></p>
 
 
-## 📁 Demo
-
-https://github.com/user-attachments/assets/1da2deb4-acb8-4d1d-a2eb-c05e25bad7a5
-
-
-
 ## 📝 License
 Open source and available under the [MIT License](LICENSE).
